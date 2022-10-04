@@ -1,5 +1,5 @@
 Welcome to the arttime wiki!
-# Installation dependencies
+# Dependencies
 arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.8) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
 
 How to test if you have a dependency?
