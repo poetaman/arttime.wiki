@@ -15,10 +15,14 @@ _**Zero dependencies, works out of the box.**_
 * ``paplay`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
-## BSD Unixes
+PRs are welcome for specific package-manager installation commands for your distro of Linux. Create a subheading here, and put the commands in a listing.
+
+## Unixes
 * ``zsh`` (>=5.8) to get arttime running
 * ``paplay`` to get timer sounds
 * ``notify-send`` to get desktop notifications
+
+PRs are welcome for specific package-manager installation commands for your flavor of Unix (BSD or other). Create a subheading here, and put the commands in a listing.
 
 ## Windows WSL
 * ``zsh`` (>=5.8) to get arttime running (un-tested)
