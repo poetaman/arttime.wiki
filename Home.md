@@ -15,14 +15,19 @@ _**Zero dependencies, works out of the box.**_
 * ``paplay`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
-PRs are welcome for specific package-manager installation commands for your distro of Linux. Create a subheading here, and put the commands in a listing.
+PRs are welcome for specific package-manager installation commands for your distro of Linux. Create a subheading here, and put the commands in a bullet list like for Debian below.
+
+### Debian
+* ``zsh``: ``apt install zsh``
+* ``paplay``: pre-installed!
+* ``notify-send``: ``apt install libnotify-bin``
 
 ## Unixes
 * ``zsh`` (>=5.8) to get arttime running
 * ``paplay`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
-PRs are welcome for specific package-manager installation commands for your flavor of Unix (BSD or other). Create a subheading here, and put the commands in a listing.
+PRs are welcome for specific package-manager installation commands for your flavor of Unix (BSD or other). Create a subheading here, and put the commands in a bullet list like for Debian above.
 
 ## Windows WSL
 * ``zsh`` (>=5.8) to get arttime running (un-tested)
