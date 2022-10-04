@@ -15,7 +15,7 @@ _**Zero dependencies, works out of the box.**_
 * ``paplay`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
-PRs are welcome for specific package-manager installation commands for your distro of Linux. Create a subheading here, and put the commands in a bullet list like for Debian below.
+To contribute your Linux's distribution-specific installation instructions, please comment on [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22)
 
 ### Debian
 * ``zsh``: ``apt install zsh``
@@ -27,11 +27,11 @@ PRs are welcome for specific package-manager installation commands for your dist
 * ``paplay`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
-PRs are welcome for specific package-manager installation commands for your flavor of Unix (BSD or other). Create a subheading here, and put the commands in a bullet list like for Debian above.
+To contribute your Unix flavor-specific installation instructions, please comment on [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23)
 
 ## Windows WSL
 * ``zsh`` (>=5.8) to get arttime running (un-tested)
 * ``??`` to get timer sounds (un-tested)
 * ``???`` to get desktop notifications (un-tested)
 
-arttime needs volunteer to test it under WSL on Windows, I do not have access to a system on which WSL would run. Feel free to drop a note in [arttime discussions](https://github.com/poetaman/arttime/discussions) or [arttime issues](https://github.com/poetaman/arttime/issues), whichever is more appropriate.
+arttime needs volunteer to test it under WSL on Windows, I do not have access to a system on which WSL would run. Feel free to drop a note in [Windows WSL support](https://github.com/poetaman/arttime/discussions/24).
