@@ -22,6 +22,9 @@ To contribute your Linux's distribution-specific installation instructions, plea
 * ``paplay``: pre-installed!
 * ``notify-send``: ``apt install libnotify-bin``
 
+### Kali
+_**Zero dependencies, works out of the box.**_
+
 ## Unixes
 * ``zsh`` (>=5.8) to get arttime running
 * ``paplay`` to get timer sounds
