@@ -12,7 +12,7 @@ _**Zero dependencies, works out of the box.**_
 
 ## Linuxes
 * ``zsh`` (>=5.8) to get arttime running
-* ``paplay`` or ``ogg123`` to get timer sounds
+* ``paplay`` or ``pw-play`` or ``ogg123`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
 To contribute your Linux's distribution-specific installation instructions, please comment on [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22)
@@ -27,7 +27,7 @@ _**Zero dependencies, works out of the box.**_
 
 ## Unixes
 * ``zsh`` (>=5.8) to get arttime running
-* ``paplay`` or ``ogg123`` to get timer sounds
+* ``paplay`` or ``pw-play`` or ``ogg123`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
 To contribute your Unix flavor-specific installation instructions, please comment on [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23)
