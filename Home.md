@@ -3,7 +3,7 @@ Welcome to the arttime wiki!
 arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.8) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
 
 How to test if you have a dependency?
-Open terminal, and run ``which <dependency_name>``. So, you would run ``which zsh`` to see if it returns path to ``zsh``. ``zsh --version`` to check if version is equal to or greater than 5.8. ``which paplay`` to see if it returns path to Pulse Audio's paplay. ``which notify-send`` to check if libnotify's notify-send binary is installed. If you don't find your OS-specific commands to install dependencies on this page, check arttime discussions: [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22), [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23), or [Windows WSL support](https://github.com/poetaman/arttime/discussions/24).
+Open terminal, and run ``which <dependency_name>``. So, you would run ``which zsh`` to see if it returns path to ``zsh``. ``zsh --version`` to check if version is equal to or greater than 5.8. ``which paplay`` to see if it returns path to Pulse Audio's paplay, or ``which ogg123`` to check if vorbis-tools is installed. ``which notify-send`` to check if libnotify's notify-send binary is installed. If you don't find your OS-specific commands to install dependencies on this page, check arttime discussions: [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22), [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23), or [Windows WSL support](https://github.com/poetaman/arttime/discussions/24).
 
 You could also first try installing and running arttime, check [arttime installation steps](https://github.com/poetaman/arttime#installation).
 
@@ -12,7 +12,7 @@ _**Zero dependencies, works out of the box.**_
 
 ## Linuxes
 * ``zsh`` (>=5.8) to get arttime running
-* ``paplay`` to get timer sounds
+* ``paplay`` or ``ogg123`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
 To contribute your Linux's distribution-specific installation instructions, please comment on [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22)
@@ -27,7 +27,7 @@ _**Zero dependencies, works out of the box.**_
 
 ## Unixes
 * ``zsh`` (>=5.8) to get arttime running
-* ``paplay`` to get timer sounds
+* ``paplay`` or ``ogg123`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
 To contribute your Unix flavor-specific installation instructions, please comment on [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23)
