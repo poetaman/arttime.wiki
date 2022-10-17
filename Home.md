@@ -21,7 +21,7 @@ To contribute your Linux's distribution-specific installation instructions, plea
 
 ### Debian
 * ``zsh``: ``apt install zsh``
-* ``vorbis-tools`` to get sounds (not strictly needed as pulseaudio is preinstalled, though recommend as a fallback to have anyway)
+* ``vorbis-tools``: ``apt install vorbis-tools`` (not strictly needed as pulseaudio is preinstalled, though recommend as a fallback to have anyway)
 * ``notify-send``: ``apt install libnotify-bin``
 
 ### Kali
