@@ -15,6 +15,8 @@ _**Zero dependencies, works out of the box.**_
 * ``paplay`` or ``pw-play`` or ``ogg123`` to get timer sounds
 * ``notify-send`` to get desktop notifications
 
+Note to the package maintainer: If you are drafting an arttime package for Linux, add only 3 dependencies for it: 1) zsh (to get it up and running), 2) vorbis-tools (provides ``ogg123`` to play sounds irrespective of sound server), and 3) libnotify-bin (or equivalent that provides command ``notify-send`` to get desktop notifications). The reason to not add sound servers like pulseaudio or pipewire is dependency is that a user might switch sound servers over time, and that shouldn't conflict with arttime.
+
 To contribute your Linux's distribution-specific installation instructions, please comment on [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22)
 
 ### Debian
@@ -29,6 +31,8 @@ _**Zero dependencies, works out of the box.**_
 * ``zsh`` (>=5.8) to get arttime running
 * ``paplay`` or ``pw-play`` or ``ogg123`` to get timer sounds
 * ``notify-send`` to get desktop notifications
+
+Note to the package maintainer: If you are drafting an arttime package for Unix, add only 3 dependencies for it: 1) zsh (to get it up and running), 2) vorbis-tools (provides ``ogg123`` to play sounds irrespective of sound server), and 3) libnotify-bin (or equivalent that provides command ``notify-send`` to get desktop notifications). The reason to not add sound servers like pulseaudio or pipewire is dependency is that a user might switch sound servers over time, and that shouldn't conflict with arttime.
 
 To contribute your Unix flavor-specific installation instructions, please comment on [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23)
 
