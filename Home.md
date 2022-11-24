@@ -1,4 +1,15 @@
 Welcome to the arttime wiki!
+
+# Render art more accurately
+The repository of arttime has different kinds of text art: 
+1. ASCII
+2. ASCII colored
+3. ANSI-unicode
+4. Unicode
+5. Unicode colored
+
+Each art type has different set of requirements to render well in a a modern unix terminal. Though one can make a configuration change to their terminal to be able to render all text art from arttime's repository well, while also continuing to use terminal for what it is originally meant — getting work done. A description on what steps are needed to achieve that result will be added here shortly.
+
 # Dependencies
 arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.7) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
 
