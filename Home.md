@@ -3,10 +3,10 @@ Welcome to the arttime wiki!
 # Render art more accurately
 The repository of arttime has different kinds of text art: 
 1. ASCII
-2. ASCII colored
+2. ASCII-colored
 3. ANSI-unicode
 4. Unicode
-5. Unicode colored
+5. Unicode-colored
 
 Each art type has different set of requirements to render well in a a modern unix terminal. Though one can make a configuration change to their terminal to be able to render all text art from arttime's repository well, while also continuing to use terminal for what it is originally meant — getting work done. A description on what steps are needed to achieve that result will be added here shortly.
 
