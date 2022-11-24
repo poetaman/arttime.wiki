@@ -1,9 +1,9 @@
 Welcome to the arttime wiki!
 # Dependencies
-arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.8) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
+arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.7) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
 
 How to test if you have a dependency?
-Open terminal, and run ``which <dependency_name>``. So, you would run ``which zsh`` to see if it returns path to ``zsh``. ``zsh --version`` to check if version is equal to or greater than 5.8. ``which paplay`` to see if it returns path to Pulse Audio's paplay, ``which pw-play`` to check if pipewire is installed or ``which ogg123`` to check if vorbis-tools is installed. ``which notify-send`` to check if libnotify's notify-send binary is installed. ``which less`` to check if ``less`` is installed. If you don't find your OS-specific commands to install dependencies on this page, check arttime discussions: [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22), [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23), or [Windows WSL support](https://github.com/poetaman/arttime/discussions/24).
+Open terminal, and run ``which <dependency_name>``. So, you would run ``which zsh`` to see if it returns path to ``zsh``. ``zsh --version`` to check if version is equal to or greater than 5.7. ``which paplay`` to see if it returns path to Pulse Audio's paplay, ``which pw-play`` to check if pipewire is installed or ``which ogg123`` to check if vorbis-tools is installed. ``which notify-send`` to check if libnotify's notify-send binary is installed. ``which less`` to check if ``less`` is installed. If you don't find your OS-specific commands to install dependencies on this page, check arttime discussions: [Linux dependency installation](https://github.com/poetaman/arttime/discussions/22), [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23), or [Windows WSL support](https://github.com/poetaman/arttime/discussions/24).
 
 You could also first try installing and running arttime, check [arttime installation steps](https://github.com/poetaman/arttime#installation).
 
@@ -11,7 +11,7 @@ You could also first try installing and running arttime, check [arttime installa
 _**Zero dependencies, works out of the box.**_
 
 ## Linuxes
-* ``zsh`` (>=5.8) to get arttime running
+* ``zsh`` (>=5.7) to get arttime running
 * ``vorbis-tools`` to get sounds (needed only if pulseaudio or pipewire are not installed, though recommend as a fallback to have anyway)
 * ``notify-send`` to get desktop notifications
 * ``less`` to navigate help pages, though arttime would fallback on ``more`` which should be preinstalled on every unix system
@@ -30,7 +30,7 @@ To contribute your Linux's distribution-specific installation instructions, plea
 _**Zero dependencies, works out of the box.**_
 
 ## Unixes
-* ``zsh`` (>=5.8) to get arttime running
+* ``zsh`` (>=5.7) to get arttime running
 * ``vorbis-tools`` to get sounds (needed only if pulseaudio or pipewire are not installed, though recommend as a fallback to have anyway)
 * ``notify-send`` to get desktop notifications
 * ``less`` to navigate help pages, though arttime would fallback on ``more`` which should be preinstalled on every unix system
@@ -40,7 +40,7 @@ Note to all Unix package maintainer: If you are drafting an arttime package for 
 To contribute your Unix flavor-specific installation instructions, please comment on [Unix dependency installation](https://github.com/poetaman/arttime/discussions/23)
 
 ## Windows WSL
-* ``zsh`` (>=5.8) to get arttime running (un-tested)
+* ``zsh`` (>=5.7) to get arttime running (un-tested)
 * ``??`` to get timer sounds (un-tested)
 * ``???`` to get desktop notifications (un-tested)
 * ``less`` to navigate help pages, though arttime would fallback on ``more`` which should be preinstalled on every unix system
