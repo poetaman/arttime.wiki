@@ -3,10 +3,28 @@ Welcome to the arttime wiki!
 # Render art more accurately
 The repository of arttime has different kinds of text art: 
 1. ASCII
-2. ANSI
-3. Unicode
+2. ANSI (Unicode restricted to [CP437](https://en.wikipedia.org/wiki/Code_page_437))
+3. Unicode (unrestricted)
 
 Each art type has different set of requirements to render well in a modern terminal. Though one can make a configuration change to their terminal to be able to render all text art from arttime's repository well, while also continuing to use terminal for what it is originally meant — getting work done. A description on what steps could be needed to achieve that result will be added here shortly.
+
+What steps could be needed to do a best-effort render of ANSI art in one's main terminal application depends on what all can come in the way of achieving an accurate render, these are:
+
+## Color
+Art in arttime's collection can be divided in four types based on color information:
+
+1. Black-and-White
+2. 16 colors
+3. 256 colors
+4. 24-bit RGB ("truecolor")
+
+Steps related to color are:
+* Contrast: Choose a color theme with big contrast between background and foreground, with background being dark. Most art in this repository was done with white on black background, though there are some which are reverse. Preferably you want to use a modern terminal application that allows switching color theme on the fly, recommendations will be added below.
+* Theme: Choose a theme whose lower 16 colors conform to hue relations which were originally intended from 16 color ANSI's inception (1:Red, 2:Green, etc...). This means not using [base16 themes](https://github.com/chriskempson/base16) of [chriskempson](https://github.com/chriskempson)'s framework for your terminals color theme as they don't respect hue relation for bright colors. While modern terminals allow mapping all of the 16 colors to the RGB values that they are comfortable with, including users affected by [color blindness](https://en.wikipedia.org/wiki/Color_blindness) (also check [vim-dichromatic](https://github.com/romainl/vim-dichromatic)), the earlier ANSI art was done using a restricted medium. If you wish to see 16 color ANSI art how it exactly looked or is exactly intended by a text artist, then select a color scheme which with default [CGA 16-color palette](https://en.wikipedia.org/wiki/Color_Graphics_Adapter).
+* Depth: Choose terminal that supports 24-bit RGB colors if possible, though most ASCII and ANSI art will display well even on 16 color terminals. Some modern unicode art requires at least 256 colors or full 24-bit RGB colors. Once you move to a terminal that supports 24-bit colors, colors in all art will display reasonably well.
+* Transparency: Most art will render well even if you turn on transparency in terminal. Though art which utilizes half-block technique of blending adjacent foreground and background colors to create shapes might not render best if background colors are made transparent while foreground colors aren't.
+
+More details coming soon...
 
 # Dependencies
 arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.7) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
