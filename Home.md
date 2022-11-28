@@ -24,7 +24,13 @@ Steps related to color are:
 * Depth: Choose terminal that supports 24-bit RGB colors if possible, though most ASCII and ANSI art will display well even on 16 color terminals. Some modern unicode art requires at least 256 colors or full 24-bit RGB colors. Once you move to a terminal that supports 24-bit colors, colors in all art will display reasonably well.
 * Transparency: Most art will render well even if you turn on transparency in terminal. Though art which utilizes half-block technique of blending adjacent foreground and background colors to create shapes might not render best if background colors are made transparent while foreground colors aren't.
 
-More details coming soon...
+## Font
+Many things related to one's font can come in the way of getting a good reproduction of text art in terminal. Moreover, text artists who produce ANSI art might want the users to appreciate their art by viewing it in a certain font. They would definitely not appreciate users to post a screenshot of their work in thin courier font on social media, as it might not show their work in correct light. Here are the things that can go wrong with font while viewing art:
+
+* Missing characters: Each of ASCII, ANSI, and Unicode art has increasing requirement for glyphs. There are very few fonts that aim to provide all unicode characters (149,186 as of v15.0 of Unicode standard). ASCII art requires just 128 characters, and is supported by all fonts worthy of use in terminal. Unicode art in arttime repository uses a very small subset of Unicode standard at the moment, one that is commonly found in fonts (braille characters, etc). ANSI art uses just 256 characters that are part of [IBM-CP437](https://en.wikipedia.org/wiki/Code_page_437). Not many fonts provide all characters of [IBM-CP437](https://en.wikipedia.org/wiki/Code_page_437). An example modern font that has a good number of glyphs while also being a font one can use for usual daily work in terminal is [Pragmasevka](https://github.com/shytikov/pragmasevka). Here is a build of it that also has nerd font glyphs: [PragmasevkaNerdFontV1p2.zip](https://github.com/poetaman/arttime/files/10101571/PragmasevkaNerdFontV1p2.zip). If you are looking for something more wide, then [IBM Plex Mono](https://github.com/IBM/plex/releases) is a possibility. And if you are looking for a font that has the most unicode characters, then [GNU Unifont](https://unifoundry.com/unifont/) is the way to go.
+
+* Character shape: To be continued...
+
 
 # Dependencies
 arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.7) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
