@@ -8,7 +8,7 @@ The repository of arttime has different kinds of text art:
 
 Each art type has different set of requirements to render well in a modern terminal. Though one can make a configuration change to their terminal to be able to render all text art from arttime's repository well, while also continuing to use terminal for what it is originally meant — getting work done. A description on what steps could be needed to achieve that result will be added here shortly.
 
-What steps could be needed to do a best-effort render of ANSI art in one's main terminal application depends on what all can come in the way of achieving an accurate render, these are: 1) colors and 2) fonts.
+What steps could be needed to do a best-effort render of ANSI art in one's main terminal application depends on what all can come in the way of achieving an accurate render, these include: 1) colors and 2) fonts.
 
 ## 1) Colors
 Art in arttime's collection can be divided in four types based on color information:
@@ -32,6 +32,9 @@ Many things related to one's font can come in the way of getting a good reproduc
 * Shape: Monospace font shape can be broadly categorized as having: narrow vs broad aspect, thin vs thick stroke. Select a font somewhere in between for those parameters. Courier fonts are definitely not something you want even for a reasonable work environment in terminal. Some text art will carry metadata in future to inform you about the font used by artist to create their work.
 
 * Mapping: For most modern terminal emulator users mapping would not require any configuration change. All text art in arttime project is unicode encoded, which all modern fonts support. Old fonts or modern fonts intended to view older text files still use old character mapping/encoding. If a user still has that, then they are recommended to use a font with correct unicode character mappings. An example of wrong font for modern terminal emulators is [C64 Pro Mono](https://style64.org/c64-truetype) as it does not conform to Unicode.
+
+## Recommended terminal emulators
+Easiest one for macOS: [iTerm2](https://iterm2.com), for multiple  OSes: [Alacritty](https://alacritty.org), [WezTerm](https://wezfurlong.org/wezterm/), [Kitty](https://sw.kovidgoyal.net/kitty/) etc. Check the list maintained [here](https://gist.github.com/sindresorhus/bed863fb8bedf023b833c88c322e44f9#now-supporting-truecolour) to know more terminals that support true colors. Most of these modern terminals also support changing color scheme and font on the fly.
 
 # Dependencies
 arttime is meant to work with _**"zero dependencies"**_, or approximately so. All one needs is zsh (>=5.7) to start using arttime. Some features like desktop notifications and sounds work out of the box on macOS, and well-configured Desktop Environment (DE) of Linux and BSD Unixes. For Linux or BSD Unix DEs that are not fully setup yet, users would need 1-2 additional packages installed on their system.
