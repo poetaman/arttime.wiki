@@ -5,8 +5,11 @@ The repository of arttime has different kinds of text art:
 1. ASCII
 2. ANSI (Unicode restricted to [CP437](https://en.wikipedia.org/wiki/Code_page_437))
 3. Unicode (unrestricted)
+4. PETSCII*
 
 Each art type has different set of requirements to render well in a modern terminal. Though one can make a configuration change to their terminal to be able to render all text art from arttime's repository well, while also continuing to use terminal for what it is originally meant — getting work done. A description on what steps could be needed to achieve that result will be added here shortly.
+
+* Not really, I plan to add PETSCII art to the repository, but that would be possible only if I find a converter that converts PETSCII to Unicode. Here's an arttime discussion related to the matter: [PETSCII to Unicode](https://github.com/poetaman/arttime/discussions/46)
 
 What steps could be needed to do a best-effort render of ANSI art in one's main terminal application depends on what all can come in the way of achieving an accurate render, these include: 1) colors and 2) fonts.
 
