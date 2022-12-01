@@ -3,15 +3,13 @@ Welcome to the arttime wiki!
 # Render art more accurately
 The repository of arttime has different kinds of text art: 
 1. ASCII
-2. ANSI (Unicode restricted to [CP437](https://en.wikipedia.org/wiki/Code_page_437))
-3. Unicode (unrestricted)
-4. PETSCII*
+2. ANSI (Unicode restricted to [CP437](https://en.wikipedia.org/wiki/Code_page_437) subset)
+3. PETSCII (Unicode restricted to arcane [Commodore 64](https://en.wikipedia.org/wiki/PETSCII#Character_set) subset)
+4. Unicode (unrestricted)
 
 Each art type has different set of requirements to render well in a modern terminal. Though one can make a configuration change to their terminal to be able to render all text art from arttime's repository well, while also continuing to use terminal for what it is originally meant — getting work done. A description on what steps could be needed to achieve that result will be added here shortly.
 
-\*Not really, I plan to add PETSCII art to the repository, but that would be possible only if I find a converter that converts PETSCII to Unicode. Here's an arttime discussion related to the matter: [PETSCII to Unicode](https://github.com/poetaman/arttime/discussions/46)
-
-What steps could be needed to do a best-effort render of ANSI art in one's main terminal application depends on what all can come in the way of achieving an accurate render, these include: 1) colors and 2) fonts.
+What steps could be needed to do a best-effort render of text art in one's main terminal application depends on what all can come in the way of achieving an accurate render, these include: 1) colors and 2) fonts.
 
 ## 1) Colors
 Art in arttime's collection can be divided in four types based on color information:
@@ -30,7 +28,7 @@ Steps related to color are:
 ## 2) Fonts
 Many things related to one's font can come in the way of getting a good reproduction of text art in terminal. Moreover, text artists who produce ANSI art might want the users to appreciate their art by viewing it in a certain font. They would definitely not appreciate users to post a screenshot of their work in thin courier font on social media, as it might not show their work in correct light. Here are the things that can go wrong with font while viewing art:
 
-* Missing characters: Each of ASCII, ANSI, and Unicode art has increasing requirement for glyphs. ASCII art requires just 128 characters, and is supported by all fonts worthy of use in terminal. ANSI art uses just 256 characters that are part of [IBM-CP437](https://en.wikipedia.org/wiki/Code_page_437). Not many fonts provide all 256 characters of [IBM-CP437](https://en.wikipedia.org/wiki/Code_page_437) though. Unicode has 149,186 characters as of v15.0 of Unicode standard. But unicode art in arttime repository uses a very small subset, one that is commonly found in fonts (braille characters, etc). An example modern font that has a good number of glyphs while also being usable for work in terminal is [Pragmasevka](https://github.com/shytikov/pragmasevka). Here is a build of it that also has nerd font glyphs: [PragmasevkaNerdFontV1p2.zip](https://github.com/poetaman/arttime/files/10101571/PragmasevkaNerdFontV1p2.zip). If you are looking for something more wide, then [IBM Plex Mono](https://github.com/IBM/plex/releases) is a possibility. And if you are looking for a font that has the most unicode characters, then [GNU Unifont](https://unifoundry.com/unifont/) is the way to go.
+* Missing characters: Each of ASCII, ANSI, and Unicode art has increasing requirement for glyphs. ASCII art requires just 128 characters, and is supported by all fonts worthy of use in terminal. ANSI/PETSCII art uses just 256 characters that are part of [IBM-CP437](https://en.wikipedia.org/wiki/Code_page_437). Not many fonts provide all 256 characters of [IBM-CP437](https://en.wikipedia.org/wiki/Code_page_437) though. Unicode has 149,186 characters as of v15.0 of Unicode standard. But unicode art in arttime repository uses a very small subset, one that is commonly found in fonts (braille characters, etc). An example modern font that has a good number of glyphs while also being usable for work in terminal is [Pragmasevka](https://github.com/shytikov/pragmasevka). Here is a build of it that also has nerd font glyphs: [PragmasevkaNerdFontV1p2.zip](https://github.com/poetaman/arttime/files/10101571/PragmasevkaNerdFontV1p2.zip). If you are looking for something more wide, then [IBM Plex Mono](https://github.com/IBM/plex/releases) is a possibility. And if you are looking for a font that has the most unicode characters, then [GNU Unifont](https://unifoundry.com/unifont/) is the way to go.
 
 * Shape: Monospace font shape can be broadly categorized as having: narrow vs broad aspect, thin vs thick stroke. Select a font somewhere in between for those parameters. Courier fonts are definitely not something you want even for a reasonable work environment in terminal. Some text art will carry metadata in future to inform you about the font used by artist to create their work.
 
