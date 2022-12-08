@@ -89,4 +89,5 @@ To contribute your Unix flavor-specific installation instructions, please commen
 
 arttime needs volunteer to test it under WSL on Windows, I do not have access to a system on which WSL would run. Feel free to drop a note in [Windows WSL support](https://github.com/poetaman/arttime/discussions/24).
 
-The following zip will have a collection of test files for arttime, users don't need to download. [test.zip](https://github.com/poetaman/arttime/files/10184150/test.zip).
+The following zip will have a collection of test files for arttime, users don't need to download. 
+[arttime_test.zip](https://github.com/poetaman/arttime/files/10184240/arttime_test.zip)
