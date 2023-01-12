@@ -1,14 +1,19 @@
 Welcome to the arttime wiki!
 
 # Scriptable
-Arttime can be controlled asynchronously by feeding keystrokes from its standard input. So keystrokes can come from a here-string, file, process pipe, or unrelated process over unix/tcp socket. This makes it the most true to Unix-philosophy, and scriptable in any language of choice. Following is a simple example:
+Arttime can be controlled asynchronously by feeding keystrokes from its standard input. So keystrokes can come from a here-string, file, process pipe, or unrelated process over unix/tcp socket. This makes it the most true to Unix-philosophy, and scriptable in any language of choice. Following are couple of simple examples:
 
+1) Simple pipe
 ```
-# feed input from a pipe
 printf 'cccg10s\nmHello World\nh' | arttime
 ```
 
 This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of main text area between 16 colors of terminal, so the three ``c``'s will change the color to your terminal's blue (it starts with red). Next ``g10s\n`` will start a 10 second timer (you will see a desktop notification if your Desktop environment is correctly setup). Then ``mHello World\n`` will change the message under art to ``Hello World``, and finally ``h`` will toggle text area to displaying art (default is ``butterfly``). All of this will happen quite fast, and then control will get transferred to your keyboard (start by pressing ``h`` to see the keybindings). While ``SCRIPT`` mode is active, arttime will show ``SCRIPT`` at the bottom right corner of the screen. Any keys pressed in ``SCRIPT`` mode will be ignored.
+
+2) Complex pipe with delays, arttime will remain in ``SCRIPT`` mode for around 18 seconds. Sit back and enjoy what you see :)
+```
+(sleep 2; printf "a"; sleep 1; printf "b"; sleep 1; printf "a"; sleep 1; printf "t"; sleep 1; printf "s";  sleep 1; printf "\n"; sleep 1; printf "m"; sleep 1; printf "We"; sleep 1; printf " didn't"; sleep 1; printf " spread"; sleep 1; printf " covid";sleep 1; printf "\!"; sleep 1; printf "\n"; sleep 1; printf "ccccccccc";) | arttime
+```
 
 More examples will be added here in future.
 
