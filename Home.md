@@ -12,7 +12,7 @@ This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of
 
 2) Complex pipe with delays, arttime will remain in ``SCRIPT`` mode for around 16 seconds.
 ```
-(sleep 2; printf "a"; sleep 1; printf "b"; sleep 1; printf "a"; sleep 1; printf "t"; sleep 1; printf "s";  sleep 1; printf "\n"; sleep 1; printf "m"; sleep 1; printf "We"; sleep 1; printf " didn't"; sleep 1; printf " spread"; sleep 1; printf " covid";sleep 1; printf "..."; sleep 1; printf "\n"; sleep 1; printf "ccccccccc"; sleep 1; printf 'g10s\n';) | arttime
+(sleep 2; printf "a"; sleep 1; printf "b"; sleep 1; printf "a"; sleep 1; printf "t"; sleep 1; printf "s";  sleep 1; printf "\n"; sleep 1; printf "m"; sleep 1; printf "We"; sleep 1; printf " didn't"; sleep 1; printf " spread"; sleep 1; printf " covid";sleep 1; printf "..."; sleep 1; printf "\n"; sleep 1; printf "ccccccccc"; sleep 2; printf 'g10s\n';) | arttime
 ```
 
 More examples will be added here in future.
