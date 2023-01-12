@@ -1,7 +1,7 @@
 Welcome to the arttime wiki!
 
 # Scriptable
-Arttime can be controlled asynchronously by feeding keystrokes from its standard input. So keystrokes can come from a here-string, file, process pipe, or unrelated process over unix/tcp socket. This makes it the most true to Unix-philosophy, and scriptable in any language of choice. Following is a simple example, more examples will be added in future.
+Arttime can be controlled asynchronously by feeding keystrokes from its standard input. So keystrokes can come from a here-string, file, process pipe, or unrelated process over unix/tcp socket. This makes it the most true to Unix-philosophy, and scriptable in any language of choice. Following is a simple example:
 
 ```
 # feed input from a pipe
@@ -9,6 +9,8 @@ printf 'cccg10s\nmHello World\nh' | arttime
 ```
 
 This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of main text area between 16 colors of terminal, so the three ``c``'s will change the color to your terminal's blue (it starts with red). Next ``g10s\n`` will start a 10 second timer (you will see a desktop notification). Then ``mHello World\n`` will change the message under art to ``Hello World``, and finally ``h`` will toggle text area to displaying art (default is ``butterfly``). It will all happen fast, and then control will get transferred to your keyboard (start with ``h`` to see the keybindings).
+
+More examples will be added here in future.
 
 # Render art more accurately
 The repository of arttime has different kinds of text art: 
