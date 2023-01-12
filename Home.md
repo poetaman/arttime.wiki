@@ -8,7 +8,7 @@ Arttime can be controlled asynchronously by feeding keystrokes from its standard
 printf 'cccg10s\nmHello World\nh' | arttime
 ```
 
-This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of main text area between 16 colors of terminal, so the three ``c``'s will change the color to your terminal's blue (it starts with red). Next ``g10s\n`` will start a 10 second timer (you will see a desktop notification if your Desktop environment is correctly setup). Then ``mHello World\n`` will change the message under art to ``Hello World``, and finally ``h`` will toggle text area to displaying art (default is ``butterfly``). It will all happen fast, and then control will get transferred to your keyboard (start with ``h`` to see the keybindings).
+This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of main text area between 16 colors of terminal, so the three ``c``'s will change the color to your terminal's blue (it starts with red). Next ``g10s\n`` will start a 10 second timer (you will see a desktop notification if your Desktop environment is correctly setup). Then ``mHello World\n`` will change the message under art to ``Hello World``, and finally ``h`` will toggle text area to displaying art (default is ``butterfly``). All of this will happen quite fast, and then control will get transferred to your keyboard (start with ``h`` to see the keybindings). While ``SCRIPT`` mode is active, arttime will show ``SCRIPT`` at the bottom right corner of the screen. Any keys pressed in ``SCRIPT`` mode will be ignored.
 
 More examples will be added here in future.
 
