@@ -39,7 +39,7 @@ Just do this:
 arttime <artscript
 ```
 
-More examples will be be added in future, but hopefully you get the point.
+More examples will be be added in future.
 
 # Render art more accurately
 The repository of arttime has different kinds of text art: 
