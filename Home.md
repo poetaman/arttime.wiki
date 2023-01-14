@@ -3,7 +3,7 @@ Welcome to the arttime wiki!
 # Scriptable
 Arttime can be controlled asynchronously by feeding keystrokes from its standard input. So keystrokes can come from a here-string, file, process pipe, or unrelated process over unix/tcp socket. This makes it the most true to Unix-philosophy, and scriptable in any language of choice. Following are couple of simple examples:
 
-1) Simple pipe
+1) Simple pipe:
 ```
 printf 'cccg10s\nmHello World\nh' | arttime
 ```
@@ -15,7 +15,31 @@ This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of
 (sleep 2; printf "a"; sleep 1; printf "b"; sleep 1; printf "a"; sleep 1; printf "t"; sleep 1; printf "s";  sleep 1; printf "\n"; sleep 1; printf "m"; sleep 1; printf "We"; sleep 1; printf " didn't"; sleep 1; printf " spread"; sleep 1; printf " covid";sleep 1; printf "..."; sleep 1; printf "\n"; sleep 1; printf "cccc"; sleep 2; printf 'g'; sleep 1; printf "1"; sleep 1; printf "0"; sleep 1; printf "s"; sleep 1; printf "\n") | arttime
 ```
 
-More examples will be added here in future.
+3) Heredoc/Herestring:
+```
+arttime <<<'cccg10s\nmHello World\nh'
+```
+or
+```
+arttime <<<$'cccg10s\nmHello World\nh'
+```
+or shells that don't support herestrings, use heredoc:
+```
+arttime << ARTKEYS
+cccg10s\nmHello World\nh
+ARTKEYS
+```
+
+4) File: Let's say we have a file named ``artscript`` that has the following contents:
+```
+cccg10s\nmHello World\nh
+```
+Just do this:
+```
+arttime <artscript
+```
+
+More examples will be be added in future, but hopefully you get the point.
 
 # Render art more accurately
 The repository of arttime has different kinds of text art: 
