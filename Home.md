@@ -34,7 +34,7 @@ ARTKEYS
 ```
 cccg10s\nmHello World\nh
 ```
-Just do this:
+One can feed the keys in that file to arttime like this:
 ```
 arttime <artscript
 ```
