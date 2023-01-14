@@ -30,13 +30,13 @@ cccg10s\nmHello World\nh
 ARTKEYS
 ```
 
-4) File: Let's say we have a file named ``artscript`` that has the following contents:
+4) File: Let's say we have a file named ``mykeystrokes.txt`` that has the following contents:
 ```
 cccg10s\nmHello World\nh
 ```
 One can feed the keys in that file to arttime like this:
 ```
-arttime <artscript
+arttime <mykeystrokes.txt
 ```
 
 More examples will be be added in future.
