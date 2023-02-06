@@ -1,9 +1,13 @@
 Welcome to the arttime wiki!
 
 # Scriptable
-Arttime can be scripted, orchestrated, and controlled asynchronously by feeding keystrokes from various sources. Keystrokes can come from a string, file, pipe, fifo or remote process either at launch or during runtime. For instance, all you might need to do is: save the sequence of keys you intend to pass to arttime in a file, and point the file to arttime. Arttime will act as if you manually typed those keys in its window. If flow control is required, one can write a controller in programming language of choice, and pipe keystrokes to arttime.
+Arttime can be scripted, orchestrated, and controlled asynchronously by feeding keystrokes from various sources. Keystrokes can come from a string, file, pipe, fifo or remote process either at launch or during runtime. For instance, all you might need to do is: save the sequence of keys you intend to pass to arttime in a file, and point the file to arttime. Arttime will act as if you manually typed those keys in its window. If flow control is required, one can write a controller in programming language of choice, and pipe keystrokes to arttime. All of this brings many benefits to the users, for instance:
 
-Following are few of simple examples, more will be added soon.
+* save time and effort required to type long and repeatedly used key sequences
+* quickly create innumerable storyboards from art in arttime's collection
+* extend arttime with myriad features
+
+Following are few very simple examples, more will be added soon.
 
 1) Simple pipe:
 ```
