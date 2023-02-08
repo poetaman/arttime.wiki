@@ -24,9 +24,7 @@ This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of
 3) Heredoc/Herestring:
 ```
 arttime <<<'cccg10s\nmHello World\nh'
-```
-or
-```
+#OR
 arttime <<<$'cccg10s\nmHello World\nh'
 ```
 or shells that don't support herestrings, use heredoc:
@@ -43,9 +41,7 @@ cccg10s\nmHello World\nh
 One can feed the keys in that file to arttime like this:
 ```
 arttime <mykeystrokes.txt
-```
-OR
-```
+#OR
 arttime -k mykeystrokes.txt
 ```
 
