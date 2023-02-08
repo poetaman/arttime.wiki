@@ -5,7 +5,7 @@ Arttime can be scripted, orchestrated, and controlled asynchronously by feeding 
 
 * save time and effort required to type long and repeatedly used key sequences
 * quickly create innumerable storyboards from art in arttime's collection
-* extend arttime with myriad features
+* extend arttime with more features
 
 Following are few very simple examples, more will be added soon.
 
@@ -43,6 +43,10 @@ cccg10s\nmHello World\nh
 One can feed the keys in that file to arttime like this:
 ```
 arttime <mykeystrokes.txt
+```
+OR
+```
+arttime -k mykeystrokes.txt
 ```
 
 More examples will be be added in future.
