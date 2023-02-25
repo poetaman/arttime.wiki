@@ -101,9 +101,10 @@ bwinnepooh2
 
 ![arttime_winnieanimation](https://user-images.githubusercontent.com/71736629/221332145-2a2dc5aa-38aa-48cc-9586-59fccfffe83e.gif)
 
-3. A storyboard keypoem [story.batscovid_8b](https://github.com/poetaman/arttime/blob/main/share/arttime/keypoems/story.batscovid_8b) that  runs a short (~2 minute) story about COVID and a fictitious company called "Fizzer". The first 1 minute of the storyboard is attached here as a video:
+3. A storyboard keypoem [story.batscovid_8b](https://github.com/poetaman/arttime/blob/main/share/arttime/keypoems/story.batscovid_8b) that  runs a short (~2 minute) story about COVID and a fictitious company called "Fizzer". The first 30 seconds of the storyboard is attached here as a video:
 
-![arttime_storyboard](https://user-images.githubusercontent.com/71736629/221332477-b773a439-9e43-402b-80a9-bfa7412e1738.mp4)
+![arttime_storyboard](https://user-images.githubusercontent.com/71736629/221332795-c923928d-3f5a-4e99-a512-74c66e8fd2ce.mp4)
+
 
 # Modes and keybindings
 Arttime can be in one of many modes at any given point in time and the meaning of keystrokes varies between these modes, the modes are:
