@@ -80,6 +80,31 @@ To read from a file at a more human pace, the filename can end with some special
 
 All the keypoem files that come preinstalled in arttime are stored under [share/arttime/keypoems](https://github.com/poetaman/arttime/tree/main/share/arttime/keypoems). There they are arranged with descriptive prefixes. For instance, prefix ``timer`` denotes that the file sets some timer or time management program, prefix ``story`` denotes that file is a arttime [storyboard](https://en.wikipedia.org/wiki/Storyboard), etc. Enjoy!
 
+Some examples follow:
+1. A timer keypoem [timer.helloworld_8b](https://github.com/poetaman/arttime/blob/main/share/arttime/keypoems/timer.helloworld_8b) that sets "helloworld" art, message, and a 1 minute timer
+```
+----
+aworldmap
+----
+mExperience joy of "Hello, World!" for 1 minute!
+----
+g1m
+```
+
+![arttime_helloworldtimer](https://user-images.githubusercontent.com/71736629/221331942-55060287-d211-4666-9f2d-235c2b62dd7f.gif)
+
+2. A animation keypoem [anim.winnepooh](https://github.com/poetaman/arttime/blob/main/share/arttime/keypoems/anim.winnepooh) that sets animation to dancing winnie animation (pardon the spelling):
+```
+awinnepooh
+bwinnepooh2
+```
+
+![arttime_winnieanimation](https://user-images.githubusercontent.com/71736629/221332145-2a2dc5aa-38aa-48cc-9586-59fccfffe83e.gif)
+
+3. A storyboard keypoem [story.batscovid_8b](https://github.com/poetaman/arttime/blob/main/share/arttime/keypoems/story.batscovid_8b) that  runs a short (~2 minute) story about COVID and a fictitious company called "Fizzer". The first 1 minute of the storyboard is attached here as a video:
+
+![arttime_storyboard](https://user-images.githubusercontent.com/71736629/221332477-b773a439-9e43-402b-80a9-bfa7412e1738.mp4)
+
 # Modes and keybindings
 Arttime can be in one of many modes at any given point in time and the meaning of keystrokes varies between these modes, the modes are:
 
