@@ -80,6 +80,33 @@ To read from a file at a more human pace, the filename can end with some special
 
 All the keypoem files that come preinstalled in arttime are stored under [share/arttime/keypoems](https://github.com/poetaman/arttime/tree/main/share/arttime/keypoems). There they are arranged with descriptive prefixes. For instance, prefix ``timer`` denotes that the file sets some timer or time management program, prefix ``story`` denotes that file is a arttime [storyboard](https://en.wikipedia.org/wiki/Storyboard), etc. Enjoy!
 
+# Modes and keybindings
+Arttime can be in one of many modes at any given point in time and the meaning of keystrokes varies between these modes, the modes are:
+
+* NORMAL
+* GETLINE
+* GETCHAR
+* SCRIPT
+* PAUSED
+
+When ``arttime`` is not being fed keystrokes from a special file, it interprets keystrokes from its tty (which in-turn is1 connected to keyboard). This is the NORMAL mode of operation, the default mode of arttime. The help/learn page that arttime displays upon launch shows the meaning of keys in this mode. While in NORMAL mode, pressing a key like ``r``, ``e``, ``l``, ``p``, can make arttime enter GETCHAR mode. This is mostly used for asking user for confirmation, and pressing ``y`` (yes) / ``n`` (no) makes arttime take appropriate action and exit GETCHAR mode. The meaning of all keys in GETCHAR mode is always shown while asking user to type a character. While in NORMAL mode, if a user presses any key (like keys ``g``,``m``,``z``...) that asks user to enter a line, arttime enters GETLINE mode. Arttime remains in this mode till user presses ``Enter``. While in GETLINE mode, the usual keyboard characters would help you construct a line. Below are some special key-bindings of GETLINE mode, the rest are same as default keybindings of zsh's line editor.
+
+```
+Arrow-up: Jump to old value in prompt history
+Arrow-down: Jump to new value in prompt history
+Arrow-left: Move cursor left
+Arrow-right: Move cursor right
+Ctrl-a: Jump to beginning of line
+Ctrl-e: Jump to end of line
+Ctrl-r: Incremental search backwards in prompt history
+Ctrl-f: Incremental search forwards in prompt history
+Ctrl-k: Pattern search forward in prompt history
+Ctrl-j: Pattern search backward in prompt history
+Ctrl-l: List prompt history items as a list (enter a number to select an item)
+```
+
+When arttime is being fed keystrokes from a source other than keyboard, it enters SCRIPT mode. Arttime remains in SCRIPT mode till either the file ends, or is sent a special sequence ``ky`` from the file, or user presses interrupt on keyboard (mostly bound to ``Ctrl-c``). While in SCRIPT mode, a user can pause/unpause reading from the file by pressing ``p``. Note: always unpause after a pause before sending ``Ctrl-c`` to end reading from file. While SCRIPT mode reading from file is paused, arttime will show PAUSED at the bottom right of the screen. After SCRIPT mode ends (for whatever reason), arttime enters NORMAL mode again to listen to user input.
+
 # Render art more accurately
 The repository of arttime has different kinds of text art: 
 1. ASCII
