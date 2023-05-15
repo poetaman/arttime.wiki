@@ -216,7 +216,7 @@ To contribute your Unix flavor-specific installation instructions, please commen
 
 ## Windows WSL
 * ``zsh`` (>=5.7) to get arttime running
-* ``wsl-notify-send.exe`` to get desktop notification and sound. Get it from here: [wsl-notify-send](https://github.com/stuartleeks/wsl-notify-send)
+* ``wsl-notify-send.exe`` to get desktop notifications and sounds. Get it from here: [wsl-notify-send](https://github.com/stuartleeks/wsl-notify-send)
 * ``less`` to navigate help pages, though arttime would fallback on ``more`` which should be preinstalled on every unix system
 
 The following zip will have a collection of test files for arttime, users don't need to download. [arttime_test.zip](https://github.com/poetaman/arttime/files/10205655/arttime_test.zip)
