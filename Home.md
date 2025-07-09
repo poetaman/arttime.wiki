@@ -9,16 +9,16 @@ Arttime can be controlled asynchronously by feeding keystrokes from various sour
 
 Following are few very simple examples, more will be added soon.
 
-1) Simple pipe:
+1) Simple pipe<sup>[1]</sup>:
 ```
-printf 'cccg10s\nmHello World\nh' | arttime
+(printf 'cccg10s\nmHello World\nh' | arttime)
 ```
 
 This will start arttime in its ``SCRIPT`` mode. Keystroke ``c`` rotates color of main text area between 16 colors of terminal, so the three ``c``'s will change the color to your terminal's blue (it starts with red). Next ``g10s\n`` will start a 10 second timer (you will see a desktop notification if your Desktop environment is correctly setup). Then ``mHello World\n`` will change the message under art to ``Hello World``, and finally ``h`` will toggle text area to displaying art (default is ``butterfly``). All of this will happen quite fast, and then control will get transferred to your keyboard (start by pressing ``h`` to see the keybindings). While ``SCRIPT`` mode is active, arttime will show ``SCRIPT`` at the bottom right corner of the screen. Any keys pressed in ``SCRIPT`` mode will be ignored.
 
-2) Complex pipe (requires an extra shell since a recent macOS/zsh update): arttime will remain in ``SCRIPT`` mode for around 22 seconds, enjoy the play!
+2) Complex pipe<sup>[1]</sup>: arttime will remain in ``SCRIPT`` mode for around 22 seconds, enjoy the play!
 ```
-zsh -c '(sleep 2; printf "a"; sleep 1; printf "b"; sleep 1; printf "a"; sleep 1; printf "t"; sleep 1; printf "s";  sleep 1; printf "\n"; sleep 1; printf "m"; sleep 1; printf "We"; sleep 1; printf " did not"; sleep 1; printf " spread"; sleep 1; printf " covid";sleep 1; printf "..."; sleep 1; printf "\n"; sleep 1; printf "cccc"; sleep 2; printf "g"; sleep 1; printf "1"; sleep 1; printf "0"; sleep 1; printf "s"; sleep 1; printf "\n") | arttime'
+((sleep 2; printf "a"; sleep 1; printf "b"; sleep 1; printf "a"; sleep 1; printf "t"; sleep 1; printf "s";  sleep 1; printf "\n"; sleep 1; printf "m"; sleep 1; printf "We"; sleep 1; printf " didn't"; sleep 1; printf " spread"; sleep 1; printf " covid";sleep 1; printf "..."; sleep 1; printf "\n"; sleep 1; printf "cccc"; sleep 2; printf "g"; sleep 1; printf "1"; sleep 1; printf "0"; sleep 1; printf "s"; sleep 1; printf "\n") | arttime)
 ```
 
 3) Heredoc/Herestring:
@@ -46,6 +46,8 @@ arttime -k mykeystrokes.txt
 ```
 
 More examples will be be added in future.
+
+[1] Note: When feeding into arttime from a pipe, wrapping the entire pipe in a subshell is the most portable way that works across shells and their versions. That said if you want to avoid the subshell, you should test both 1) and 2) on your system without subshell. If arttime responds to keypresses after pipe ends for either case, then you don't need to wrap the entire pipe subshell for that case. Prior to zsh 5.9 on macOS while launching the pipe from zsh, both 1) and 2) used to work without a subshell; since zsh 5.9 2) requires a subshell but 1) doesn't. But on the same system, while launching the pipe from bash/ksh/tcsh doesn't require wrapping the entire pipe in a subshell. The examples above show the subshells to make it work for all users, with the hope that a more curious user will put effort to read this and figure on their own if they need to wrap the entire pipe in subshells. It could be that this is an unexpected behavior that has creeped into zsh 5.9, only time will tell.
 
 ## Keypoem file format
 A file containing keystrokes for arttime is called "keypoem" in arttime's UI. The format of keypoem file is WYTIWYS (What you type is what you store), i.e. you would store the same characters in the file that you would have otherwise typed in arttime to create an effect (set timer, art, color, message etc). There are only couple of differences which we discuss below, but first here is the meaning of keys in arttime interface (which arttime displays upon launch by default):
