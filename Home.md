@@ -45,6 +45,8 @@ arttime <mykeystrokes.txt
 arttime -k mykeystrokes.txt
 ```
 
+A difference in the above two commands is that passing a file to option ``-k`` enables an additional feature. If the file name ends in a suffix like _8b, it limits the rate of read to 8 bytes/s. More suffix formats are explained in the following section.
+
 More examples will be be added in future.
 
 [1] Note: When feeding into arttime from a pipe, wrapping the entire pipe in a subshell is the most portable way that works across shells and their versions. That said if you want to avoid the subshell, you should test both 1) and 2) on your system without subshell. If arttime responds to keypresses after pipe ends for either case, then you don't need to wrap the entire pipe subshell for that case. Prior to zsh 5.9 on macOS while launching the pipe from zsh, both 1) and 2) used to work without a subshell; since zsh 5.9 2) requires a subshell but 1) doesn't. But on the same system, while launching the pipe from bash/ksh/tcsh doesn't require wrapping the entire pipe in a subshell. The examples above show the subshells to make it work for all users, with the hope that a more curious user will put effort to read this and figure on their own if they need to wrap the entire pipe in subshells. It could be that this is an unexpected behavior that has creeped into zsh 5.9, only time will tell.
